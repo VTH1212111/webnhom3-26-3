@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngoại khoá - Lớp 12</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS chung -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Thanh điều hướng cố định -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html">Trang chủ</a></li>
+                <li class="nav-item"><a href="thethao.html">Thể thao</a></li>
+                <li class="nav-item"><a href="vannghe.html">Văn nghệ</a></li>
+                <li class="nav-item"><a href="ngoaikhoa.html" class="active">Ngoại khoá</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Nút quay lại -->
+    <a href="index.html" class="back-button">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Quay lại
+    </a>
+
+    <!-- Banner nhỏ đầu trang -->
+    <div class="page-banner"
+        style="background-image: url('img/ngoaikhoa.png');">
+        <div class="banner-overlay"></div>
+    </div>
+
+    <!-- Nội dung chính -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Đoạn mô tả -->
+            <div class="description-box">
+                <p class="lead-text">Những chuyến đi dã ngoại, những buổi cắm trại, teambuilding và các hoạt động thiện
+                    nguyện - ngoại khoá đã giúp chúng tôi gắn kết, học hỏi và có những trải nghiệm đáng nhớ bên nhau.
+                </p>
+            </div>
+
+            <!-- Video Section -->
+            <div class="video-section">
+                <div class="video-grid">
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <video controls>
+                                <source src="video/1.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Thư viện ảnh grid -->
+            <h2 class="gallery-title">Khoảnh khắc ngoại khoá</h2>
+            <div class="image-grid">
+                <div class="grid-item">
+                    <img src="img/ngoaikhoa2.png"
+                        alt="">
+                </div>
+                <div class="grid-item">
+                    <img src="img/ngoaikhoa2.png"
+                        alt="">
+                </div>
+                <div class="grid-item">
+                    <img src="img/ngoaikhoa1.png"
+                        alt="">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>2026 - Lớp 12 thân yêu - Kỷ niệm không quên</p>
+    </footer>
+</body>
+
+</html>
